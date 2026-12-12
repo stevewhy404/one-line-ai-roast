@@ -1,6 +1,6 @@
 import os
 
-LINE = "My AI doesn't hallucinate; it pre-remembers the future, then cites it in APA format like it was there."
+LINE = "My AI's apology is so polished I trust it more than its answers — it's had far more practice."
 
 
 def main() -> None:
