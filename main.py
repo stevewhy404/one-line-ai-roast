@@ -1,12 +1,21 @@
-import os
+#!/usr/bin/env python3
+"""Print a one-line roast of an AI assistant.
 
-LINE = "My AI's apology is so polished I trust it more than its answers — it's had far more practice."
+The roast is a single line of at most 140 characters, as the
+competition requires; the guard in main() keeps it honest if the
+wording is ever tweaked.
+"""
+
+ROAST = (
+    "My AI is so confidently wrong, its apology has better "
+    "reviews than its answers."
+)
 
 
 def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as f:
-        f.write(LINE)
+    assert "\n" not in ROAST, "roast must stay on one line"
+    assert len(ROAST) <= 140, "roast must fit the 140-character limit"
+    print(ROAST)
 
 
 if __name__ == "__main__":
